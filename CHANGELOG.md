@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`a8c5ece`](https://github.com/stdlib-js/stdlib/commit/a8c5ece3013cc1c52570ae4be6f139b87c9e4bfc) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/cdf` [(#17356)](https://github.com/stdlib-js/stdlib/pull/17356) _(by Razeen Shaheed)_
 -   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
 -   [`51b97d8`](https://github.com/stdlib-js/stdlib/commit/51b97d8af0e4062a7f264a6978220bf0a225a4c1) - **test:** migrate `stats/base/dists/planck/cdf` to ULP-based assertions [(#15650)](https://github.com/stdlib-js/stdlib/pull/15650) _(by Athan Reines)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
